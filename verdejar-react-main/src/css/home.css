@@ -1,0 +1,43 @@
+.home {
+  width: 100%;
+  height: auto;
+  padding: 20px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.home hr {
+  width: 80%;
+  height: 1px;
+  background-color: var(--marrom);
+  border: none;
+  justify-self: center;
+  opacity: 0.2;
+}
+
+.home p {
+  color: var(--marrom);
+  font-weight: 500;
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.home-image {
+  height: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.home a {
+  color: var(--verde-escuro);
+  font-weight: 700;
+  margin: 20px 0;
+  font-size: 1rem;
+}
+
+.home-image img {
+  object-fit: cover;
+  filter: drop-shadow(0 0 6px var(--marrom));
+  border-radius: 500px;
+  height: 500px;
+}

@@ -1,0 +1,80 @@
+.header-icon {
+  width: 60px;
+  height: 60px;
+  display: block;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.header-icon:hover {
+  transform: scale(1.1);
+}
+
+.list-header-config {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  list-style: none;
+}
+
+.link-text {
+  text-decoration: none;
+  color: var(--verde-claro);
+  font-size: 18px;
+}
+
+.link-text:hover {
+  text-decoration: underline;
+}
+
+.login {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--verde-claro);
+  border-radius: 15px;
+  padding: 8px 16px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.login:hover {
+  transform: scale(1.1);
+}
+
+.login-text {
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--verde-botao-hover);
+}
+
+.login-text:hover {
+  color: var(--marrom);
+  text-decoration: underline;
+}
+
+.header-iframe {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+  border: none;
+  height: 60px;
+}
+
+.title-container {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.title-container h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 600;
+}

@@ -1,0 +1,62 @@
+form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 10px auto;
+  padding: 2rem;
+  background-color: var(--verde-claro);
+  color: var(--verde-escuro);
+}
+
+form label {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+form input,
+form textarea,
+form button {
+  padding: 0.5rem;
+  border: 0.5px solid var(--marrom);
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+form button {
+  background-color: var(--verde-escuro);
+  color: var(--verde-claro);
+  border: none;
+  width: 50%;
+  margin-top: 30px;
+  align-self: center;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: var(--verde-botao-hover);
+}
+
+.perfil-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  align-content: center;
+  padding: 20px;
+  margin: 40px 60px;
+  background-color: var(--verde-claro);
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.perfil-form img {
+  width: 300px;
+  height: 300px;
+  justify-self: center;
+}
+
+.perfil-form p {
+  color: var(--marrom);
+  font-weight: 500;
+  font-size: 1rem;
+  text-align: center;
+}
